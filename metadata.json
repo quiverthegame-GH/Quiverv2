@@ -1,0 +1,5 @@
+{
+  "name": "Quiver! AI Trivia",
+  "description": "An AI-powered trivia quiz game that provides unlimited questions across different categories. Users can filter by category and difficulty, get a new question with a click, and reveal the answer and an explanation with a second click.",
+  "requestFramePermissions": []
+}
